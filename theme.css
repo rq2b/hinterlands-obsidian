@@ -2,7 +2,6 @@
 .theme-light {
   color-scheme: dark;
 
-  /* Core tokens */
   --theme-bg: #222222;
   --theme-surface: #222222;
   --theme-surface-elevated: #222222;
@@ -94,6 +93,7 @@
   --code-function: var(--theme-accent);
   --code-important: var(--theme-warning);
   --code-operator: var(--theme-accent);
+  --code-property: var(--theme-border-strong);
 
   --blockquote-color: var(--theme-text-muted);
   --table-border-color: var(--theme-border);
