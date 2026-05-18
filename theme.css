@@ -18,9 +18,9 @@
   --theme-text-muted: rgba(255, 255, 255, 0.70);
   --theme-text-faint: rgba(255, 255, 255, 0.55);
 
-  --radius-sm: 8px;
-  --radius-md: 10px;
-  --radius-lg: 12px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
   --blur-backdrop: 0px;
   --shadow-soft: none;
 
