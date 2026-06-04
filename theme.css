@@ -14,7 +14,7 @@
   --theme-warning: #a0a0a0;
   --theme-danger: #7c7c7c;
   --theme-muted: #b9b9b9;
-  --theme-text: #ffffff;
+  --theme-text: #bdbdbd;
   --theme-text-muted: rgba(255, 255, 255, 0.70);
   --theme-text-faint: rgba(255, 255, 255, 0.55);
 
@@ -62,8 +62,8 @@
   --text-success: var(--theme-success);
   --text-warning: var(--theme-warning);
 
-  --link-color: var(--theme-accent);
-  --link-color-hover: var(--theme-accent-strong);
+  --link-color: #ffffff;
+  --link-color-hover: #ffffff;
   --link-external-color: var(--theme-accent-soft);
   --link-unresolved-color: var(--theme-warning);
 
@@ -99,9 +99,9 @@
   --table-border-color: var(--theme-border);
   --table-header-background: rgba(255, 255, 255, var(--opacity-subtle));
 
-  --h1-color: var(--theme-text);
-  --h2-color: #e6e6e6;
-  --h3-color: #d6d6d6;
+  --h1-color: #ffffff;
+  --h2-color: #ffffff;
+  --h3-color: #ffffff;
   --h4-color: #c7c7c7;
   --h5-color: var(--theme-muted);
   --h6-color: #a8a8a8;
@@ -266,4 +266,20 @@ a.tag:hover,
 .markdown-rendered hr {
   border: none;
   border-top: 1px solid rgba(82, 82, 82, 0.90);
+}
+
+.markdown-rendered strong,
+.cm-strong,
+.cm-formatting-strong,
+
+.cm-inline-code,
+.cm-formatting-code,
+
+.cm-formatting,
+.cm-formatting-header,
+.cm-hmd-header,
+
+.cm-editor .tok-meta,
+.cm-s-obsidian span.cm-hashtag {
+    color: #ffffff !important;
 }
