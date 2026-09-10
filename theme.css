@@ -255,13 +255,9 @@ a.tag:hover,
   color: var(--text-muted);
 }
 
-.callout[data-callout="info"] { --callout-color: 134, 134, 134; }
-.callout[data-callout="note"] { --callout-color: 104, 104, 104; }
-.callout[data-callout="tip"] { --callout-color: 139, 139, 139; }
-.callout[data-callout="success"] { --callout-color: 139, 139, 139; }
-.callout[data-callout="warning"] { --callout-color: 160, 160, 160; }
-.callout[data-callout="danger"] { --callout-color: 124, 124, 124; }
-.callout[data-callout="quote"] { --callout-color: 82, 82, 82; }
+.callout .callout-icon .svg-icon {
+  color: var(--theme-accent-soft)
+}
 
 .markdown-rendered hr {
   border: none;
