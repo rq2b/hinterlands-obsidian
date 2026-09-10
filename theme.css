@@ -279,3 +279,61 @@ a.tag:hover,
 .cm-s-obsidian span.cm-hashtag {
     color: #ffffff !important;
 }
+
+
+/* callouts */
+
+.callout[data-callout="concept"],
+.callout[data-callout="breakdown"] {
+    --callout-color: 140, 140, 140;
+    --callout-icon: lucide-book-open;
+
+    background-color: rgba(120, 120, 120, 0.08);
+    border: 1px solid rgba(160, 160, 160, 0.18);
+    
+    border-radius: 0px;
+}
+
+/* Header */
+.callout[data-callout="concept"] .callout-title,
+.callout[data-callout="breakdown"] .callout-title {
+    background-color: rgba(255, 255, 255, 0.02);
+
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+
+    color: #cfcfcf;
+
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* Content */
+.callout[data-callout="concept"] .callout-content,
+.callout[data-callout="breakdown"] .callout-content {
+    color: #b8b8b8;
+
+    line-height: 1.65;
+}
+
+/* Inline code */
+.callout[data-callout="concept"] code,
+.callout[data-callout="breakdown"] code {
+    background-color: rgba(255, 255, 255, 0.06);
+
+    color: #d7d7d7;
+
+    border-radius: 0px;
+    padding: 0.1em 0.35em;
+}
+
+/* Code blocks */
+.callout[data-callout="concept"] pre,
+.callout[data-callout="breakdown"] pre {
+    background-color: rgba(0, 0, 0, 0.18);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    border-radius: 0px;
+}
+
