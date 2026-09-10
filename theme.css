@@ -337,3 +337,7 @@ a.tag:hover,
     border-radius: 0px;
 }
 
+/* hide inline title */
+.internal-embed[alt*="no-title"] .markdown-embed-title {
+  display: none;
+}
